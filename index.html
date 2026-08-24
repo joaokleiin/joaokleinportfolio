@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de João Arthur Klein, Desenvolvedor Frontend. Experiências digitais modernas, interfaces responsivas e projetos web.">
+  <meta name="keywords" content="João Arthur Klein, Frontend Developer, Desenvolvedor Frontend, JavaScript, React, Portfólio">
+  <meta name="author" content="João Arthur Klein">
+  <meta property="og:title" content="João Arthur Klein | Frontend Developer">
+  <meta property="og:description" content="Portfólio cyberpunk/neon de João Arthur Klein, Desenvolvedor Frontend.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/photo.jpg">
+  <meta name="theme-color" content="#050508">
+  <title>João Arthur Klein | Frontend Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="intro-overlay" aria-hidden="true">
+    <div id="intro-text">Hi...</div>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <nav id="navbar" aria-label="Navegação principal">
+      <a class="nav-logo magnetic" href="#home" aria-label="João Arthur Klein">JAK</a>
+      <ul class="nav-links">
+        <li><a class="magnetic" href="#home">Home</a></li>
+        <li><a class="magnetic" href="#about">About</a></li>
+        <li><a class="magnetic" href="#projects">Projects</a></li>
+        <li><a class="magnetic" href="#resume">Resume</a></li>
+      </ul>
+      <a href="#" target="_blank" rel="noopener" class="btn-github magnetic">
+        <i class="fab fa-github" aria-hidden="true"></i> GitHub
+      </a>
+      <button class="hamburger magnetic" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <section id="home" class="section hero-section" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-kicker" data-text="< Hello, World! />"></p>
+        <h1 id="hero-title" class="hero-title">
+          <span>João Arthur</span>
+          <span>Klein</span>
+        </h1>
+        <p class="hero-role">Frontend Developer</p>
+        <p class="hero-tagline">Transformando ideias em experiências digitais.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#projects">Ver Projetos</a>
+          <a class="btn btn-secondary magnetic" href="assets/resume/cv.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <a class="scroll-indicator magnetic" href="#about" aria-label="Rolar para About">
+        <span>Scroll</span>
+        <i class="fas fa-arrow-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="section-shell about-grid">
+        <div class="photo-wrapper reveal-left">
+          <div class="photo-ring" aria-hidden="true"></div>
+          <div class="photo-fallback" aria-hidden="true"><img src="assets/img/WhatsApp Image 2026-08-17 at 14.25.51 (1).jpeg" alt="João Arthur Klein"></div>
+          <img src="assets/img/photo.jpg" alt="João Arthur Klein" class="profile-photo" onerror="this.style.display='none'; this.previousElementSibling.style.display='grid';">
+        </div>
+
+        <div class="about-content reveal-right">
+          <p class="section-eyebrow">About</p>
+          <h2 id="about-title" class="section-title">Criando interfaces com energia, precisão e propósito.</h2>
+          <p class="about-bio">
+            Tenho 20 anos, sou estudante de Análise e Desenvolvimento de Sistemas
+            na Universidade de Passo Fundo e atuo como Técnico de Informática na
+            Prefeitura Municipal de Soledade. Apaixonado por tecnologia, busco criar
+            soluções modernas, eficientes e com experiências visuais marcantes.
+          </p>
+
+          <div class="education-card">
+            <div class="edu-icon" aria-hidden="true">🎓</div>
+            <div class="edu-content">
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p class="edu-institution">Universidade de Passo Fundo</p>
+              <p class="edu-period">2023 — Cursando · 4° Semestre</p>
+            </div>
+          </div>
+
+          <div class="skills-wrap" aria-label="Tecnologias">
+            <div class="skill-category">
+              <h3>Frontend</h3>
+              <div class="skill-badges">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+                <span>Next.js</span><span>Bootstrap</span><span>Ionic</span><span>ChartJS</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Backend & Database</h3>
+              <div class="skill-badges">
+                <span>Python</span><span>MongoDB</span><span>MySQL</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>DevOps & Tools</h3>
+              <div class="skill-badges">
+                <span>Docker</span><span>Git</span><span>GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+      <div class="section-shell">
+        <p class="section-eyebrow">Projects</p>
+        <h2 id="projects-title" class="section-title">Projetos com foco em utilidade real e acabamento visual.</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-project="ti-management">
+            <div class="card-header">
+              <div class="card-icon" aria-hidden="true">⚙️</div>
+              <div class="card-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Docker</span>
+              </div>
+            </div>
+            <h3 class="card-title">Gestão de Equipamentos de TI</h3>
+            <p class="card-desc">
+              Sistema completo para gerenciamento do parque tecnológico de empresas e órgãos públicos.
+              Controle de ativos, histórico de manutenções e alocação por setor.
+            </p>
+            <button class="btn-card-details magnetic" type="button">Ver Detalhes <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+          </article>
+
+          <article class="project-card project-placeholder" aria-label="Mais projetos em breve">
+            <div class="placeholder-icon" aria-hidden="true">+</div>
+            <p>Mais projetos em breve...</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section" aria-labelledby="resume-title">
+      <div class="section-shell resume-shell">
+        <p class="section-eyebrow">Resume</p>
+        <h2 id="resume-title" class="section-title">Trajetória em desenvolvimento e infraestrutura.</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-type">💼 Experiência</span>
+              <h3>Técnico de Informática</h3>
+              <p class="timeline-org">Prefeitura Municipal de Soledade</p>
+              <p class="timeline-period">[MÊS/ANO DE INÍCIO] — Presente</p>
+              <p class="timeline-desc">
+                Manutenção preventiva e corretiva de equipamentos, suporte técnico aos usuários,
+                gerenciamento de rede e infraestrutura de TI da instituição pública.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-type">🎓 Educação</span>
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p class="timeline-org">Universidade de Passo Fundo</p>
+              <p class="timeline-period">2023 — Cursando · 4° Semestre</p>
+            </div>
+          </article>
+        </div>
+        <a href="assets/resume/cv.pdf" download class="btn-download magnetic">
+          <i class="fas fa-download" aria-hidden="true"></i> Download CV
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p class="footer-name">João Arthur Klein</p>
+      <p class="footer-title">Frontend Developer</p>
+      <div class="footer-links">
+        <a class="magnetic" href="#" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a class="magnetic" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 — Feito com café e muito código</p>
+    </footer>
+  </main>
+
+  <div id="modal-overlay" class="hidden" aria-hidden="true">
+    <div id="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="magnetic" type="button" aria-label="Fechar modal">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/three-bg.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/intro.js"></script>
+</body>
+</html>
