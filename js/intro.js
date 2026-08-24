@@ -5,29 +5,29 @@ function applyGlitch() {
 }
 
 window.addEventListener("load", () => {
-  if (new URLSearchParams(window.location.search).has("skipIntro")) {
-    document.getElementById("intro-overlay").style.display = "none";
-    document.getElementById("main-content").style.opacity = "1";
+  const overlay = document.getElementById("intro-overlay");
+  const mainContent = document.getElementById("main-content");
+
+  const finishIntro = () => {
+    overlay.style.display = "none";
+    overlay.style.zIndex = "-999";
+    mainContent.style.opacity = "1";
     initThreeBackground();
     initScrollAnimations();
+    window.startHeroTypewriter?.();
+  };
+
+  if (new URLSearchParams(window.location.search).has("skipIntro")) {
+    finishIntro();
     return;
   }
 
   if (typeof gsap === "undefined") {
-    document.getElementById("intro-overlay").style.display = "none";
-    document.getElementById("main-content").style.opacity = "1";
-    initThreeBackground();
-    initScrollAnimations();
+    finishIntro();
     return;
   }
 
-  const tl = gsap.timeline({
-    onComplete: () => {
-      document.getElementById("intro-overlay").style.display = "none";
-      initThreeBackground();
-      initScrollAnimations();
-    }
-  });
+  const tl = gsap.timeline({ onComplete: finishIntro });
 
   tl.to("#intro-text", { opacity: 1, duration: 0.6 })
     .to("#intro-text", { duration: 0.7 })
@@ -40,6 +40,5 @@ window.addEventListener("load", () => {
       document.getElementById("intro-text").textContent = "Welcome.";
     })
     .to("#intro-text", { duration: 0.6 })
-    .to("#intro-overlay", { scaleY: 0, transformOrigin: "top", duration: 1, ease: "power4.inOut" })
-    .to("#main-content", { opacity: 1, duration: 0.4 }, "-=0.3");
+    .to("#intro-overlay", { scaleY: 0, transformOrigin: "top", duration: 1, ease: "power4.inOut" });
 });

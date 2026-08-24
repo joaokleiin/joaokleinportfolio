@@ -1,14 +1,10 @@
 const projects = {
   "ti-management": {
     title: "Sistema de Gestão de Equipamentos de TI",
-    description: `
-      Sistema web desenvolvido para auxiliar na gestão e controle do parque de equipamentos de
-      informática em ambientes corporativos e órgãos públicos.
-
-      Permite o cadastro completo de ativos de TI, rastreamento por número de série/patrimônio,
-      histórico de manutenções realizadas, alocação por setor ou usuário, e geração de relatórios
-      de inventário.
-    `,
+    description: [
+      "Sistema web desenvolvido para auxiliar na gestão e controle do parque de equipamentos de informática em ambientes corporativos e órgãos públicos.",
+      "Permite o cadastro completo de ativos de TI, rastreamento por número de série e patrimônio, histórico de manutenções realizadas, alocação por setor ou usuário e geração de relatórios de inventário."
+    ],
     tech: ["React", "Node.js", "MongoDB", "Docker", "JavaScript"],
     github: "#",
     status: "Em desenvolvimento"
@@ -27,7 +23,7 @@ function initNavbar() {
   const links = document.querySelector(".nav-links");
 
   const updateNav = () => {
-    navbar?.classList.toggle("is-scrolled", window.scrollY > 50);
+    navbar?.classList.toggle("scrolled", window.scrollY > 50);
   };
 
   updateNav();
@@ -114,7 +110,7 @@ function initModal() {
   function openProjectModal(project) {
     body.innerHTML = `
       <h2 id="modal-title">${project.title}</h2>
-      <p>${project.description.trim().replace(/\n+/g, "</p><p>")}</p>
+      ${project.description.map((paragraph) => `<p>${paragraph}</p>`).join("")}
       <div class="modal-tech">
         ${project.tech.map((item) => `<span class="tag">${item}</span>`).join("")}
       </div>
