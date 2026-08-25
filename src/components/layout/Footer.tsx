@@ -3,7 +3,8 @@ import { links } from "@/lib/data";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border py-10">
+    <footer className="relative border-t border-white/[0.06] py-12">
+      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-blue/20 to-transparent" />
       <div className="container-page flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-semibold text-text-primary">João Arthur Klein</p>

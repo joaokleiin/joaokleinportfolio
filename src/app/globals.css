@@ -8,17 +8,29 @@
 
 html {
   scroll-behavior: smooth;
-  background: #08080C;
+  background: #060609;
 }
 
 body {
   background:
-    radial-gradient(circle at top left, rgba(79, 142, 247, 0.13), transparent 32rem),
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.13), transparent 32rem),
     radial-gradient(circle at top right, rgba(124, 58, 237, 0.11), transparent 34rem),
     radial-gradient(circle at 50% 42rem, rgba(37, 211, 102, 0.06), transparent 28rem),
-    #08080C;
-  color: #FAFAFA;
+    #060609;
+  color: #F8FAFC;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+  opacity: 0.035;
+  pointer-events: none;
+  z-index: 1;
 }
 
 ::-webkit-scrollbar {
@@ -26,16 +38,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #08080C;
+  background: #060609;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #3F3F46;
+  background: #475569;
   border-radius: 2px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #4F8EF7;
+  background: #60A5FA;
 }
 
 ::selection {
@@ -44,7 +56,14 @@ body {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #4F8EF7 0%, #7C3AED 100%);
+  background: linear-gradient(135deg, #F8FAFC 0%, #60A5FA 50%, #7C3AED 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-blue {
+  background: linear-gradient(90deg, #3B82F6, #60A5FA);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -61,16 +80,32 @@ body {
 
 .neon-card {
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.05),
-    0 20px 80px rgba(0, 0, 0, 0.35),
-    0 0 55px rgba(79, 142, 247, 0.08);
+    0 4px 24px rgba(0, 0, 0, 0.4),
+    0 1px 0 rgba(255, 255, 255, 0.04) inset;
 }
 
 .neon-card:hover {
   box-shadow:
-    0 0 0 1px rgba(79, 142, 247, 0.28),
-    0 22px 90px rgba(0, 0, 0, 0.42),
-    0 0 70px rgba(79, 142, 247, 0.16);
+    0 8px 40px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(59, 130, 246, 0.3);
+}
+
+.neon-border {
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.neon-border:hover {
+  border-color: rgba(96, 165, 250, 0.55);
+  box-shadow: 0 0 24px rgba(59, 130, 246, 0.25), 0 0 48px rgba(59, 130, 246, 0.1);
+}
+
+.glow-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
 }
 
 .whatsapp-glow {

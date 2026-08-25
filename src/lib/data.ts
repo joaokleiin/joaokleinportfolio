@@ -6,8 +6,8 @@ export const whatsappMessage =
 export const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
 export const links = {
-  github: "[GITHUB_URL]",
-  linkedin: "[LINKEDIN_URL]"
+  github: "https://github.com/joaokleiin",
+  linkedin: "https://www.linkedin.com/in/joaoarthurklein/"
 };
 
 export type ServiceIcon = "layout" | "monitor" | "box" | "wrench";
@@ -93,8 +93,9 @@ export const projects = [
     description:
       "Aplicação web para controle completo do parque tecnológico de órgãos públicos. Cadastro de ativos, histórico de manutenções e alocação por setor.",
     tags: ["React", "Node.js", "MongoDB", "Docker"],
-    image: "/projects/gestao-ti.png",
-    github: "[GITHUB_URL]"
+    image: "/projects/gestaoTI.png",
+    github: "https://github.com/joaokleiin/assetti"
+    
   }
 ];
 

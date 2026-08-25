@@ -10,7 +10,8 @@ export default function HowItWorks() {
       <div className="container-page">
         <SectionTitle label="Processo" title="Como funciona?" centered />
 
-        <div className="mt-12 flex flex-col gap-8 lg:flex-row lg:gap-0">
+        <div className="relative mt-12 flex flex-col gap-8 lg:flex-row lg:gap-0">
+          <div className="absolute left-[calc(12.5%+20px)] right-[calc(12.5%+20px)] top-8 hidden h-px bg-gradient-to-r from-brand-blue/40 via-brand-purple/40 to-brand-blue/40 lg:block" />
           {steps.map((step, index) => (
             <motion.article
               key={step.number}
@@ -20,10 +21,10 @@ export default function HowItWorks() {
               transition={{ duration: 0.5, delay: index * 0.15 }}
               className="relative flex-1 lg:px-5"
             >
-              {index < steps.length - 1 ? (
-                <div className="absolute left-[5.5rem] right-0 top-7 hidden border-t border-border lg:block" />
-              ) : null}
-              <p className="gradient-text font-mono text-5xl font-bold opacity-80">{step.number}</p>
+              <div className="relative z-10 mb-4 flex size-16 items-center justify-center rounded-full border border-neon-border bg-bg-card shadow-neon-sm">
+                <span className="font-mono text-sm font-bold text-brand-blue">{step.number}</span>
+                <div className="absolute inset-0 -z-10 rounded-full bg-brand-blue/10 blur-md" />
+              </div>
               <h3 className="mt-5 font-semibold text-text-primary">{step.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-text-secondary">{step.description}</p>
             </motion.article>

@@ -45,10 +45,11 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 border-b border-border bg-bg-primary/80 backdrop-blur-md transition-shadow ${
+      className={`sticky top-0 z-50 border-b border-white/[0.06] bg-bg-primary/75 backdrop-blur-xl transition-shadow ${
         scrolled ? "shadow-lg shadow-black/20" : ""
       }`}
     >
+      <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-brand-blue/30 to-transparent" />
       <nav className="container-page flex h-16 items-center justify-between gap-5">
         <Link href="#" className="text-sm font-semibold tracking-tight text-text-primary sm:text-base">
           João Arthur Klein

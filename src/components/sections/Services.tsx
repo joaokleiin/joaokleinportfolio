@@ -40,15 +40,17 @@ export default function Services() {
                 transition={{ duration: 0.5, delay: index * 0.08 }}
                 layout
                 onClick={() => setActive(isActive ? -1 : index)}
-                className={`neon-card group min-h-[250px] rounded-xl border bg-bg-card p-6 text-left transition duration-300 ${
+                className={`neon-card neon-border group relative min-h-[250px] overflow-hidden rounded-xl border bg-bg-card p-6 text-left transition duration-300 ${
                   isActive
                     ? "border-border-hover lg:col-span-2"
                     : "border-border hover:-translate-y-1 hover:border-border-hover"
                 } ${active !== -1 && !isActive ? "lg:opacity-55" : ""}`}
               >
-                <div className={isActive ? "flex items-start gap-5" : "text-center"}>
+                <div className="absolute -right-4 -top-4 size-24 rounded-full bg-brand-blue/10 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100" />
+                <div className="absolute left-6 right-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-blue/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                <div className={isActive ? "relative z-10 flex items-start gap-5" : "relative z-10 text-center"}>
                   <span
-                    className={`inline-flex size-14 items-center justify-center rounded-xl border border-brand-blue/25 bg-brand-blue/10 text-brand-blue shadow-[0_0_30px_rgba(79,142,247,0.2)] ${
+                    className={`inline-flex size-14 items-center justify-center rounded-xl border border-brand-blue/25 bg-brand-blue/10 text-brand-blue shadow-neon-sm transition-all duration-300 group-hover:border-brand-blue/40 group-hover:bg-brand-blue/20 ${
                       isActive ? "shrink-0" : "mx-auto"
                     }`}
                   >

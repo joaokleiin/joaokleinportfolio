@@ -7,8 +7,10 @@ import { whatsappUrl } from "@/lib/data";
 
 export default function CTA() {
   return (
-    <section className="relative overflow-hidden py-24">
-      <div className="absolute left-1/2 top-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-blue/10 blur-[120px]" />
+    <section className="relative overflow-hidden py-32">
+      <div className="glow-blob left-1/2 top-1/2 h-[400px] w-[700px] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(ellipse,rgba(59,130,246,0.2),transparent_70%)]" />
+      <div className="glow-blob bottom-0 right-[10%] size-[400px] bg-[radial-gradient(ellipse,rgba(124,58,237,0.12),transparent_70%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(rgba(59,130,246,0.1)_1px,transparent_1px)] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_50%,black,transparent)] [background-size:32px_32px]" />
       <motion.div
         initial={{ opacity: 0, y: 28 }}
         whileInView={{ opacity: 1, y: 0 }}

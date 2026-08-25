@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github } from "lucide-react";
+import { ArrowUpRight, Github } from "lucide-react";
 import Image from "next/image";
 import Badge from "@/components/ui/Badge";
 import SectionTitle from "@/components/ui/SectionTitle";
@@ -21,16 +21,20 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group overflow-hidden rounded-xl border border-border bg-bg-card transition duration-200 hover:border-border-hover"
+              className="neon-border group relative overflow-hidden rounded-2xl border border-white/10 bg-bg-card transition duration-300 hover:-translate-y-1 hover:shadow-neon-md"
             >
-              <div className="overflow-hidden border-b border-border">
+              <div className="relative h-52 overflow-hidden border-b border-border bg-bg-secondary">
                 <Image
                   src={project.image}
                   alt={`Screenshot de ${project.title}`}
                   width={1280}
                   height={720}
-                  className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-bg-card via-transparent to-transparent" />
+                <span className="absolute left-3 top-3 rounded-md border border-brand-blue/25 bg-brand-blue/10 px-2 py-0.5 font-mono text-xs text-brand-blue">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
               </div>
               <div className="p-6">
                 <div className="flex flex-wrap gap-2">
@@ -46,10 +50,11 @@ export default function Projects() {
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-brand-blue"
+                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-medium text-text-secondary transition-colors hover:text-brand-blue"
                 >
-                  <Github size={16} />
+                  <Github size={14} />
                   Ver repositório
+                  <ArrowUpRight size={13} />
                 </a>
               </div>
             </motion.article>

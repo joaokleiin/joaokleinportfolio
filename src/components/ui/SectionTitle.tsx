@@ -1,7 +1,7 @@
 import { clsx } from "clsx";
 
 type SectionTitleProps = {
-  label: string;
+  label?: string;
   title: string;
   subtitle?: string;
   centered?: boolean;
@@ -15,9 +15,11 @@ export default function SectionTitle({
 }: SectionTitleProps) {
   return (
     <div className={clsx(centered && "mx-auto text-center")}>
-      <p className="font-mono text-xs uppercase tracking-widest text-brand-blue">
-        {label}
-      </p>
+      {label ? (
+        <p className="font-mono text-xs uppercase tracking-widest text-brand-blue">
+          {label}
+        </p>
+      ) : null}
       <h2 className="mt-3 text-3xl font-bold tracking-tight text-text-primary md:text-4xl">
         {title}
       </h2>
