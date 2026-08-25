@@ -11,7 +11,7 @@ export default function Projects() {
   return (
     <section id="projects" className="section-padding">
       <div className="container-page">
-        <SectionTitle label="Portfólio" title="Projetos que resolvem problemas reais" />
+        <SectionTitle title="Projetos que resolvem problemas reais" />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
           {projects.map((project, index) => (
