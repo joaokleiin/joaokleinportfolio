@@ -45,20 +45,20 @@ export const services = [
 
 export const problemSolution = [
   {
+    problem: "Processos manuais",
+    solution: "Sistema personalizado"
+  },
+  {
     problem: "Empresa sem presença digital",
-    solution: "Landing page profissional no ar em menos de 2 semanas"
+    solution: "Site profissional"
   },
   {
-    problem: "Processos manuais que consomem tempo",
-    solution: "Sistema web que automatiza e libera sua equipe para o que importa"
+    problem: "Ideia de produto",
+    solution: "MVP ou SaaS"
   },
   {
-    problem: "Ideia de produto SaaS sem estrutura técnica",
-    solution: "MVP funcional, pronto para validar com usuários reais"
-  },
-  {
-    problem: "Site lento, feio e que não converte",
-    solution: "Redesign completo com foco em performance e conversão"
+    problem: "Informações espalhadas",
+    solution: "Dashboard centralizado"
   }
 ];
 

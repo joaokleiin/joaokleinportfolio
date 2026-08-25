@@ -15,6 +15,7 @@ body {
   background:
     radial-gradient(circle at top left, rgba(79, 142, 247, 0.13), transparent 32rem),
     radial-gradient(circle at top right, rgba(124, 58, 237, 0.11), transparent 34rem),
+    radial-gradient(circle at 50% 42rem, rgba(37, 211, 102, 0.06), transparent 28rem),
     #08080C;
   color: #FAFAFA;
   -webkit-font-smoothing: antialiased;
@@ -58,16 +59,42 @@ body {
   padding-block: 6rem;
 }
 
+.neon-card {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.05),
+    0 20px 80px rgba(0, 0, 0, 0.35),
+    0 0 55px rgba(79, 142, 247, 0.08);
+}
+
+.neon-card:hover {
+  box-shadow:
+    0 0 0 1px rgba(79, 142, 247, 0.28),
+    0 22px 90px rgba(0, 0, 0, 0.42),
+    0 0 70px rgba(79, 142, 247, 0.16);
+}
+
+.whatsapp-glow {
+  background: #25D366;
+  color: #06120A;
+  box-shadow:
+    0 0 0 1px rgba(37, 211, 102, 0.42),
+    0 0 26px rgba(37, 211, 102, 0.45),
+    0 18px 48px rgba(37, 211, 102, 0.18);
+}
+
+.whatsapp-glow:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 1px rgba(37, 211, 102, 0.68),
+    0 0 34px rgba(37, 211, 102, 0.58),
+    0 22px 58px rgba(37, 211, 102, 0.24);
+}
+
 .mask-marquee {
   mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
 }
 
 .photo-cut {
   clip-path: polygon(0% 5%, 95% 0%, 100% 95%, 5% 100%);
-  transition: clip-path 300ms ease, transform 300ms ease;
-}
-
-.photo-cut:hover {
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-  transform: translateY(-4px);
 }
